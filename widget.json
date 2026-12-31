@@ -1,0 +1,19 @@
+{
+  "harness": "2.7",
+  "platform": "android",
+  "painted": true,
+  "name": "Milestone",
+  "prompt": "Widget con sei obiettivi per il 2027: un passo avanti e uno indietro per ogni obiettivo, e una spiegazione per ciascuno.",
+  "look": {
+    "style": "one quiet rope line"
+  },
+  "hosts": [],
+  "connector": null,
+  "updates": [
+    {
+      "kind": "clock",
+      "origin": "inferred",
+      "every": 1440
+    }
+  ]
+}
